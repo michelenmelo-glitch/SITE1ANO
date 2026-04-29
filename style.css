@@ -1,0 +1,40 @@
+body{
+    background-color: rgba(211, 119, 235, 0.769);
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+h3{
+    color: rgb(223, 24, 34);
+}
+h2{
+    color: rgb(14, 174, 110);
+}
+h1{
+    color: darkorange;
+}
+h4{
+    color: darkmagenta;
+}
+h5{
+    color: blue;
+}
+h6{
+    color: deeppink;
+}
+img{
+    width: 160px;
+    height: 160px;
+}
+
+li{
+    transition: 0.3s;
+}
+
+li:hover{
+    color: rgb(247, 225, 21);
+    font-size: 30px;
+}
